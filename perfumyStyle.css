@@ -1,0 +1,106 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+}
+
+/* Navbar */
+.navbar {
+    background-color: black;
+    color: white;
+    padding: 15px;
+}
+
+.logo {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.navbar ul {
+    list-style: none;
+    float: right;
+    margin-right: 20px;
+}
+
+.navbar li {
+    display: inline;
+    color: gray;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: gray;
+}
+
+.navbar a:hover {
+    color: white;
+}
+
+/* Search */
+.search {
+    text-align: center;
+    margin: 30px;
+}
+
+.search input {
+    width: 60%;
+    padding: 10px;
+    border: 1px solid gray;
+}
+
+/* Products */
+.products {
+    text-align: center;
+}
+
+.box {
+    border: 2px solid black;
+    display: inline-block;
+    width: 220px;
+    margin: 20px;
+}
+
+.box img {
+    width: 100%;
+    height: 250px;
+}
+
+.box p {
+    padding: 10px;
+}
+
+.box:hover {
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+/* About */
+.about {
+    text-align: center;
+    margin: 40px;
+}
+
+.about h2 {
+    margin-bottom: 10px;
+}
+
+/* Footer */
+.footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.footer h3 {
+    margin-bottom: 10px;
+}
+
+.copy {
+    color: gray;
+    font-size: 14px;
+    margin-top: 10px;
+}
